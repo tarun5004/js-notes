@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Episode 16 - Event Handling in JavaScript</title>
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+    <h1>🎯 Episode 16 - Event Handling Playground</h1>
+
+    <!-- ========== SECTION 1: Basic Click Event ========== -->
+    <section id="click-section">
+        <h2>1. Click Event Demo</h2>
+        <button id="myBtn">Click Me!</button>
+        <p id="click-output">Yahan result aayega...</p>
+    </section>
+
+    <!-- ========== SECTION 2: Event Target Demo ========== -->
+    <section id="target-section">
+        <h2>2. event.target Demo</h2>
+        <div id="color-box">
+            <button class="color-btn" data-color="red">Red</button>
+            <button class="color-btn" data-color="blue">Blue</button>
+            <button class="color-btn" data-color="green">Green</button>
+        </div>
+        <p id="target-output">Kisi bhi button pe click karo...</p>
+    </section>
+
+    <!-- ========== SECTION 3: Event Bubbling Demo ========== -->
+    <section id="bubbling-section">
+        <h2>3. Event Bubbling & Capturing Demo ⭐</h2>
+        <div id="grandparent" class="box grandparent">
+            👴 Grandparent
+            <div id="parent" class="box parent">
+                👨 Parent
+                <div id="child" class="box child">
+                    👶 Child
+                </div>
+            </div>
+        </div>
+        <p id="bubbling-output">Kisi bhi box pe click karo...</p>
+    </section>
+
+    <!-- ========== SECTION 4: Mouse Events ========== -->
+    <section id="mouse-section">
+        <h2>4. Mouse Events Demo</h2>
+        <div id="mouse-box" class="mouse-box">
+            Mouse yahan lao!
+        </div>
+        <p id="mouse-output">Mouse events yahan dikhenge...</p>
+    </section>
+
+    <!-- ========== SECTION 5: Keyboard Events ========== -->
+    <section id="keyboard-section">
+        <h2>5. Keyboard Events Demo</h2>
+        <input type="text" id="keyboard-input" placeholder="Yahan type karo...">
+        <p id="keyboard-output">Key info yahan aayegi...</p>
+    </section>
+
+    <!-- ========== SECTION 6: Form Events ========== -->
+    <section id="form-section">
+        <h2>6. Form Events & Validation Demo ⭐</h2>
+        <form id="myForm">
+            <label for="username">Name:</label>
+            <input type="text" id="username" name="username" placeholder="Apna naam likho">
+            
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Email likho">
+            
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" placeholder="Umar likho">
+            
+            <label for="city">City:</label>
+            <select id="city" name="city">
+                <option value="">-- City chuno --</option>
+                <option value="delhi">Delhi</option>
+                <option value="mumbai">Mumbai</option>
+                <option value="bangalore">Bangalore</option>
+            </select>
+            
+            <button type="submit">Submit Form</button>
+        </form>
+        <p id="form-output">Form result yahan aayega...</p>
+    </section>
+
+    <!-- ========== SECTION 7: classList Demo ========== -->
+    <section id="classlist-section">
+        <h2>7. classList - add, remove, toggle ⭐</h2>
+        <div id="classlist-box" class="classlist-box">
+            Mujhe style karo!
+        </div>
+        <button id="add-btn">Add Class</button>
+        <button id="remove-btn">Remove Class</button>
+        <button id="toggle-btn">Toggle Class</button>
+    </section>
+
+    <!-- ========== SECTION 8: Scroll Event ========== -->
+    <section id="scroll-section">
+        <h2>8. Scroll Event Demo</h2>
+        <p id="scroll-output">Page scroll karo aur dekho...</p>
+    </section>
+
+    <!-- Load all JS files -->
+    <script src="../js/events.js"></script>
+</body>
+</html>
